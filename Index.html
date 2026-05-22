@@ -9,103 +9,104 @@
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            background: linear-gradient(180deg, #E0F2FE 0%, #FFFFFF 100%);
-        }
+  .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(180deg, #E0F2FE 0%, #FFFFFF 100%);
+  }
+  /* Page styles */
     </style>
 <script id="tailwind-config">
       tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "error": "#ba1a1a",
-                    "on-primary-container": "#5e6f79",
-                    "secondary": "#735c00",
-                    "on-error-container": "#93000a",
-                    "on-primary-fixed-variant": "#384953",
-                    "on-tertiary-container": "#176ebf",
-                    "secondary-fixed-dim": "#eec200",
-                    "on-background": "#0b1c30",
-                    "outline": "#73787b",
-                    "on-secondary-fixed": "#231b00",
-                    "surface-bright": "#f8f9ff",
-                    "on-secondary-fixed-variant": "#574500",
-                    "secondary-fixed": "#ffe083",
-                    "on-surface": "#0b1c30",
-                    "on-error": "#ffffff",
-                    "on-secondary-container": "#6f5900",
-                    "tertiary-fixed": "#d4e3ff",
-                    "surface-container": "#e5eeff",
-                    "on-surface-variant": "#43474b",
-                    "on-tertiary-fixed": "#001c39",
-                    "tertiary-fixed-dim": "#a4c9ff",
-                    "inverse-on-surface": "#eaf1ff",
-                    "surface-container-low": "#eff4ff",
-                    "on-secondary": "#ffffff",
-                    "surface-dim": "#cbdbf5",
-                    "primary-fixed": "#d3e5f1",
-                    "surface-container-high": "#dce9ff",
-                    "surface-tint": "#50616b",
-                    "error-container": "#ffdad6",
-                    "surface-container-highest": "#d3e4fe",
-                    "primary-fixed-dim": "#b7c9d5",
-                    "surface": "#f8f9ff",
-                    "tertiary-container": "#e9f0ff",
-                    "on-tertiary": "#ffffff",
-                    "surface-variant": "#d3e4fe",
-                    "inverse-surface": "#213145",
-                    "background": "#f8f9ff",
-                    "surface-container-lowest": "#ffffff",
-                    "inverse-primary": "#b7c9d5",
-                    "on-tertiary-fixed-variant": "#004883",
-                    "secondary-container": "#fed01b",
-                    "primary-container": "#e0f2fe",
-                    "outline-variant": "#c3c7cb",
-                    "on-primary": "#ffffff",
-                    "primary": "#50616b",
-                    "tertiary": "#0060ac",
-                    "on-primary-fixed": "#0c1e26"
-            },
-            "borderRadius": {
-                    "DEFAULT": "0.25rem",
-                    "lg": "0.5rem",
-                    "xl": "0.75rem",
-                    "full": "9999px"
-            },
-            "spacing": {
-                    "container-margin-mobile": "20px",
-                    "section-gap": "64px",
-                    "container-margin-desktop": "80px",
-                    "base": "8px",
-                    "gutter": "24px"
-            },
-            "fontFamily": {
-                    "label-sm": ["Plus Jakarta Sans"],
-                    "display-lg": ["Plus Jakarta Sans"],
-                    "headline-lg-mobile": ["Plus Jakarta Sans"],
-                    "headline-md": ["Plus Jakarta Sans"],
-                    "body-md": ["Plus Jakarta Sans"],
-                    "headline-lg": ["Plus Jakarta Sans"],
-                    "label-md": ["Plus Jakarta Sans"],
-                    "body-lg": ["Plus Jakarta Sans"]
-            },
-            "fontSize": {
-                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
-                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
-                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
-                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
-                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
-                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
-            }
-          },
-        },
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "error": "#ba1a1a",
+        "on-primary-container": "#5e6f79",
+        "secondary": "#735c00",
+        "on-error-container": "#93000a",
+        "on-primary-fixed-variant": "#384953",
+        "on-tertiary-container": "#176ebf",
+        "secondary-fixed-dim": "#eec200",
+        "on-background": "#0b1c30",
+        "outline": "#73787b",
+        "on-secondary-fixed": "#231b00",
+        "surface-bright": "#f8f9ff",
+        "on-secondary-fixed-variant": "#574500",
+        "secondary-fixed": "#ffe083",
+        "on-surface": "#0b1c30",
+        "on-error": "#ffffff",
+        "on-secondary-container": "#6f5900",
+        "tertiary-fixed": "#d4e3ff",
+        "surface-container": "#e5eeff",
+        "on-surface-variant": "#43474b",
+        "on-tertiary-fixed": "#001c39",
+        "tertiary-fixed-dim": "#a4c9ff",
+        "inverse-on-surface": "#eaf1ff",
+        "surface-container-low": "#eff4ff",
+        "on-secondary": "#ffffff",
+        "surface-dim": "#cbdbf5",
+        "primary-fixed": "#d3e5f1",
+        "surface-container-high": "#dce9ff",
+        "surface-tint": "#50616b",
+        "error-container": "#ffdad6",
+        "surface-container-highest": "#d3e4fe",
+        "primary-fixed-dim": "#b7c9d5",
+        "surface": "#f8f9ff",
+        "tertiary-container": "#e9f0ff",
+        "on-tertiary": "#ffffff",
+        "surface-variant": "#d3e4fe",
+        "inverse-surface": "#213145",
+        "background": "#f8f9ff",
+        "surface-container-lowest": "#ffffff",
+        "inverse-primary": "#b7c9d5",
+        "on-tertiary-fixed-variant": "#004883",
+        "secondary-container": "#fed01b",
+        "primary-container": "#e0f2fe",
+        "outline-variant": "#c3c7cb",
+        "on-primary": "#ffffff",
+        "primary": "#50616b",
+        "tertiary": "#0060ac",
+        "on-primary-fixed": "#0c1e26"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "container-margin-mobile": "20px",
+        "section-gap": "64px",
+        "container-margin-desktop": "80px",
+        "base": "8px",
+        "gutter": "24px"
+      },
+      "fontFamily": {
+        "label-sm": ["Plus Jakarta Sans"],
+        "display-lg": ["Plus Jakarta Sans"],
+        "headline-lg-mobile": ["Plus Jakarta Sans"],
+        "headline-md": ["Plus Jakarta Sans"],
+        "body-md": ["Plus Jakarta Sans"],
+        "headline-lg": ["Plus Jakarta Sans"],
+        "label-md": ["Plus Jakarta Sans"],
+        "body-lg": ["Plus Jakarta Sans"]
+      },
+      "fontSize": {
+        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+        "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+      }
+    },
+  },
       }
     </script>
 </head>
@@ -144,36 +145,40 @@
 <h1 class="font-headline-lg text-headline-lg text-on-surface mb-4">Wetter für deine Reise prüfen</h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-10">Gib dein Reiseziel ein und sieh dir das aktuelle Wetter an. Plane deinen perfekten Trip mit Echtzeitdaten.</p>
 <div class="w-full max-w-xl space-y-6">
-<div class="relative group">
+<div class="relative group" id="search-container">
 <div class="absolute inset-y-0 left-6 flex items-center pointer-events-none">
 <span class="material-symbols-outlined text-secondary" data-icon="search">search</span>
 </div>
-<input class="w-full pl-16 pr-6 py-5 bg-white/80 border-none rounded-full shadow-xl shadow-primary/5 focus:ring-2 focus:ring-primary/20 backdrop-blur-sm text-body-lg font-body-lg" placeholder="Wohin geht die Reise?" type="text"/>
+  <input id="search-input" class="w-full pl-16 pr-6 py-5 bg-white/80 border-none rounded-full shadow-xl shadow-primary/5 focus:ring-2 focus:ring-primary/20 backdrop-blur-sm text-body-lg font-body-lg" placeholder="Wohin geht die Reise?" type="text" autocomplete="off"/>
+<div id="search-suggestions" class="hidden absolute left-0 right-0 mt-2 rounded-3xl bg-white shadow-xl shadow-primary/10 border border-surface-container-highest overflow-hidden z-20">
+<ul class="divide-y divide-surface-container-high"></ul>
 </div>
-<button class="px-10 py-4 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:scale-95 duration-200 shadow-lg shadow-primary/20 transition-all inline-flex items-center gap-2">
-                    Wetter anzeigen
-                    <span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</div>
+<button id="search-btn" class="px-10 py-4 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:scale-95 duration-200 shadow-lg shadow-primary/20 transition-all inline-flex items-center gap-2">
+        Wetter anzeigen
+        <span class="material-symbols-outlined text-[20px]" data-icon="arrow_forward">arrow_forward</span>
 </button>
 </div>
 </section>
 <!-- Main Weather Display -->
 <section class="grid grid-cols-1 gap-gutter">
 <!-- Sample Location Card: Palma, Mallorca -->
-<div class="bg-surface-container-lowest rounded-[24px] p-8 md:p-12 shadow-[0_30px_60px_-15px_rgba(59,130,246,0.1)] relative overflow-hidden border border-white/50 group">
+<div id="weather-card" class="bg-surface-container-lowest rounded-[24px] p-8 md:p-12 shadow-[0_30px_60px_-15px_rgba(59,130,246,0.1)] relative overflow-hidden border border-white/50 group">
 <!-- Background visual element -->
 <div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary-container/20 rounded-full blur-3xl group-hover:bg-secondary-container/30 transition-all duration-700"></div>
 <div class="relative z-10 flex flex-col md:flex-row justify-between gap-12">
 <div class="flex-1">
 <div class="flex items-center gap-2 mb-2">
 <span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
-<h2 class="font-headline-md text-headline-md text-on-surface">Palma, Mallorca</h2>
+<h2 class="font-headline-md text-headline-md text-on-surface card-city">Berlin, Land Berlin, Deutschland</h2>
 </div>
 <p class="font-label-md text-label-md text-on-surface-variant mb-8 uppercase tracking-wider">Aktuelles Wetter</p>
 <div class="flex items-end gap-6 mb-8">
-<span class="font-display-lg text-display-lg text-on-surface text-[80px] leading-none">24°C</span>
+<span class="font-display-lg text-display-lg text-on-surface card-temp text-[80px] leading-none">24°C</span>
 <div class="flex flex-col pb-2">
-<span class="font-headline-md text-headline-md text-secondary">Sonnig</span>
-<span class="font-body-md text-body-md text-on-surface-variant">Gefühlt wie 26°C</span>
+<span class="font-headline-md text-headline-md text-secondary card-weather-label">Sonnig</span>
+<span class="font-body-md text-body-md text-on-surface-variant card-current-time">Jetzt um 12:15</span>
+<span class="font-body-md text-body-md text-on-surface-variant card-feelslike">Gefühlt 26°C</span>
 </div>
 </div>
 <div class="flex flex-wrap gap-6">
@@ -192,10 +197,15 @@
 </div>
 </div>
 </div>
+        <div class="mt-8">
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-4">Tagesverlauf</h3>
+          <div id="date-selector" class="flex gap-3 items-center mb-4"></div>
+          <div id="hourly-forecast" class="flex gap-4 overflow-x-auto py-2"></div>
+        </div>
 </div>
 <div class="flex-none flex flex-col items-center justify-center min-w-[200px]">
 <span class="material-symbols-outlined text-[140px] text-secondary leading-none drop-shadow-2xl" data-icon="wb_sunny" style="font-variation-settings: &#39;FILL&#39; 1;">wb_sunny</span>
-<div class="mt-4 bg-white px-4 py-2 rounded-full shadow-sm border border-outline-variant/10">
+<div class="mt-4 bg-white px-4 py-2 rounded-full shadow-sm border border-outline-variant/10 card-highlow">
 <p class="font-label-md text-label-md text-on-surface">H: 27° L: 19°</p>
 </div>
 </div>
@@ -294,4 +304,335 @@
 </div>
 </div>
 </footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const input = document.getElementById('search-input');
+  const btn = document.getElementById('search-btn');
+  const card = document.getElementById('weather-card');
+  const suggestionsBox = document.getElementById('search-suggestions');
+  const suggestionList = suggestionsBox.querySelector('ul');
+  const searchContainer = document.getElementById('search-container');
+  const defaultPlace = {
+    name: 'Berlin',
+    admin1: 'Land Berlin',
+    country: 'Deutschland',
+    latitude: 52.52,
+    longitude: 13.405
+  };
+  let selectedPlace = defaultPlace;
+  let searchTimeout = null;
+  let forecastData = null;
+  let selectedDateStr = null;
+  // Unsplash/gallery removed — no-op placeholders
+  // previous gallery and keyboard logic removed to keep layout clean
+
+  function openSuggestions(){
+    suggestionsBox.classList.remove('hidden');
+  }
+
+  function closeSuggestions(){
+    suggestionsBox.classList.add('hidden');
+  }
+
+  function formatPlace(place){
+    const parts = [place.name];
+    if(place.admin1) parts.push(place.admin1);
+    if(place.country) parts.push(place.country);
+    return parts.join(', ');
+  }
+
+  function setInputFromPlace(place){
+    input.value = formatPlace(place);
+    selectedPlace = place;
+    closeSuggestions();
+    fetchWeatherFor(place);
+  }
+
+  function renderSuggestions(places){
+    suggestionList.innerHTML = '';
+    places.forEach(place => {
+      const item = document.createElement('li');
+      item.className = 'px-4 py-3 cursor-pointer hover:bg-surface-container-highest transition-colors text-on-surface';
+      item.textContent = formatPlace(place);
+      item.addEventListener('click', () => setInputFromPlace(place));
+      suggestionList.appendChild(item);
+    });
+    if(places.length > 0){
+      openSuggestions();
+    } else {
+      closeSuggestions();
+    }
+  }
+
+  function getWeatherIcon(code){
+    if(code === 0) return 'wb_sunny';
+    if(code === 1 || code === 2 || code === 3) return 'partly_cloudy_day';
+    if((code >= 45 && code <= 48) || (code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return 'rainy';
+    if((code >= 71 && code <= 77) || (code >= 85 && code <= 86)) return 'snowing';
+    return 'cloud';
+  }
+
+  function getWeatherLabel(code){
+    if(code === 0) return 'Sonnig';
+    if(code === 1) return 'Leicht bewölkt';
+    if(code === 2) return 'Teilweise bewölkt';
+    if(code === 3) return 'Bewölkt';
+    if(code >= 45 && code <= 48) return 'Nebel';
+    if(code >= 51 && code <= 67) return 'Regen';
+    if(code >= 71 && code <= 77) return 'Schnee';
+    if(code >= 80 && code <= 82) return 'Regnerisch';
+    if(code >= 85 && code <= 86) return 'Schneefall';
+    return 'Wolkig';
+  }
+
+  function formatTime(timestamp){
+    if(!timestamp) return '';
+    const d = new Date(timestamp);
+    return d.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'});
+  }
+
+  
+
+  function renderDateSelector(daily){
+    const sel = document.getElementById('date-selector');
+    sel.innerHTML = '';
+    if(!daily || !Array.isArray(daily.time)) return;
+    daily.time.forEach((d, i) => {
+      const label = i === 0 ? 'Heute' : new Date(d).toLocaleDateString('de-DE', {weekday: 'short', day: '2-digit', month: '2-digit'});
+      const btn = document.createElement('button');
+      btn.className = 'px-3 py-2 rounded-full bg-surface-container-low/50 hover:bg-primary-container/20 transition-colors';
+      btn.textContent = label;
+      btn.dataset.date = d;
+      btn.addEventListener('click', () => {
+        selectedDateStr = d;
+        // highlight
+        Array.from(sel.querySelectorAll('button')).forEach(b=>b.classList.remove('ring-2','ring-primary'));
+        btn.classList.add('ring-2','ring-primary');
+        renderHourlyForecast(forecastData, selectedDateStr);
+      });
+      sel.appendChild(btn);
+    });
+    // default select first
+    if(daily.time.length > 0){
+      selectedDateStr = daily.time[0];
+      const firstBtn = sel.querySelector('button');
+      if(firstBtn) firstBtn.classList.add('ring-2','ring-primary');
+    }
+  }
+
+  function renderHourlyForecast(data, selectedDate){
+    const hourlyContainer = document.getElementById('hourly-forecast');
+    hourlyContainer.innerHTML = '';
+    if(!data || !data.hourly || !Array.isArray(data.hourly.time)){
+      hourlyContainer.innerHTML = '<p class="text-on-surface-variant">Keine Tagesdaten verfügbar.</p>';
+      return;
+    }
+    if(!selectedDate){
+      selectedDate = data.hourly.time[0].split('T')[0];
+    }
+    const importantHours = [6,9,12,15,18,21];
+    const hourlyEntries = data.hourly.time
+      .map((time, index) => ({
+        time,
+        temp: data.hourly.temperature_2m?.[index],
+        code: data.hourly.weathercode?.[index]
+      }))
+      .filter(entry => entry.time.startsWith(selectedDate))
+      .filter(entry => importantHours.includes(new Date(entry.time).getHours()));
+
+    if(hourlyEntries.length === 0){
+      hourlyContainer.innerHTML = '<p class="text-on-surface-variant">Keine Tagesdaten verfügbar.</p>';
+      return;
+    }
+    hourlyEntries.forEach(entry => {
+      const date = new Date(entry.time);
+      const label = date.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'});
+      const icon = getWeatherIcon(entry.code);
+      const temp = entry.temp !== undefined ? Math.round(entry.temp) + '°' : '—';
+      const item = document.createElement('div');
+      item.className = 'min-w-[120px] bg-surface-container-low/50 p-4 rounded-[20px] text-center flex-shrink-0';
+      item.innerHTML = `
+        <p class="font-label-sm text-label-sm text-on-surface-variant mb-2">${label}</p>
+        <span class="material-symbols-outlined text-secondary text-4xl mb-2" data-icon="${icon}" style="font-variation-settings: 'FILL' 1;">${icon}</span>
+        <p class="font-label-md text-label-md text-on-surface">${temp}</p>
+      `;
+      hourlyContainer.appendChild(item);
+    });
+  }
+
+  async function fetchPlaces(query, count = 5){
+    try{
+      const geoRes = await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(query)}&count=${count}&language=de`);
+      const geo = await geoRes.json();
+      return Array.isArray(geo.results) ? geo.results : [];
+    } catch(err){
+      console.error(err);
+      return [];
+    }
+  }
+
+  async function fetchWeatherFor(placeOrQuery){
+    try{
+      let place = null;
+      if(typeof placeOrQuery === 'string'){
+        if(selectedPlace && formatPlace(selectedPlace).toLowerCase() === placeOrQuery.toLowerCase()){
+          place = selectedPlace;
+        } else {
+          const places = await fetchPlaces(placeOrQuery, 5);
+          if(places.length === 0){ alert('Ort nicht gefunden'); return; }
+          if(places.length === 1){
+            place = places[0];
+          } else {
+            renderSuggestions(places);
+            alert('Bitte wähle einen Ort aus der Liste aus.');
+            return;
+          }
+        }
+      } else {
+        place = placeOrQuery;
+      }
+
+      if(!place){ alert('Ort nicht gefunden'); return; }
+
+      const lat = place.latitude;
+      const lon = place.longitude;
+      const name = formatPlace(place);
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true&hourly=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weathercode&daily=temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days=5`;
+      const res = await fetch(url);
+      const data = await res.json();
+
+      const title = card.querySelector('.card-city') || (()=>{ const el=document.createElement('h2'); el.className='font-headline-md text-headline-md text-on-surface card-city'; card.querySelector('.flex-1').prepend(el); return el; })();
+      title.textContent = name;
+
+      const cur = data.current_weather || {};
+      const tempEl = card.querySelector('.card-temp') || (()=>{ const el=document.createElement('span'); el.className='font-display-lg text-display-lg text-on-surface card-temp text-[80px] leading-none'; card.querySelector('.flex.items-end')?.insertBefore(el, card.querySelector('.flex.items-end').firstChild); return el; })();
+      tempEl.textContent = cur.temperature !== undefined ? Math.round(cur.temperature) + '°C' : '—';
+
+      const weatherLabelEl = card.querySelector('.card-weather-label');
+      const timeEl = card.querySelector('.card-current-time');
+      const feelsEl = card.querySelector('.card-feelslike');
+      const currentTimeFormatted = cur.time ? formatTime(cur.time) : '';
+      if(weatherLabelEl){ weatherLabelEl.textContent = getWeatherLabel(cur.weathercode); }
+      if(timeEl){ timeEl.textContent = currentTimeFormatted ? `Jetzt um ${currentTimeFormatted}` : ''; }
+      let feelsLike = '—';
+      if(data.hourly && data.hourly.time){
+        const idx = data.hourly.time.indexOf(cur.time);
+        if(idx >= 0){
+          feelsLike = data.hourly.apparent_temperature?.[idx] !== undefined ? Math.round(data.hourly.apparent_temperature[idx]) + '°' : '—';
+        }
+      }
+      if(feelsEl){ feelsEl.textContent = feelsLike !== '—' ? `Gefühlt ${feelsLike}` : ''; }
+
+      let humidity = '—';
+      let wind = cur.windspeed !== undefined ? cur.windspeed + ' km/h' : '—';
+      if(data.hourly && data.hourly.time){
+        const idx = data.hourly.time.indexOf(cur.time);
+        if(idx >= 0){
+          humidity = data.hourly.relative_humidity_2m[idx] + '%';
+          wind = (data.hourly.wind_speed_10m && data.hourly.wind_speed_10m[idx] !== undefined) ? data.hourly.wind_speed_10m[idx] + ' km/h' : wind;
+        }
+      }
+
+      function setOrCreateInfo(label, value){
+        const key = 'info' + label.replace(/\s+/g,'');
+        let node = card.querySelector('.' + key);
+        if(!node){
+          const wrap = document.createElement('div');
+          wrap.className = 'flex items-center gap-3 bg-surface-container-low px-5 py-3 rounded-full ' + key;
+          wrap.innerHTML = `<div><p class="font-label-sm text-label-sm text-on-surface-variant">${label}</p><p class="font-label-md text-label-md text-on-surface">${value}</p></div>`;
+          card.querySelector('.flex.flex-wrap')?.appendChild(wrap);
+        } else {
+          node.querySelector('p:last-child').textContent = value;
+        }
+      }
+
+      setOrCreateInfo('Luftfeuchtigkeit', humidity);
+      setOrCreateInfo('Windgeschwindigkeit', wind);
+      // save fetched data and render selectable days + hourly for selected day
+      forecastData = data;
+      if(data.daily && data.daily.time){
+        renderDateSelector(data.daily);
+        selectedDateStr = data.daily.time[0];
+        renderHourlyForecast(data, selectedDateStr);
+      } else if(data.hourly && data.hourly.time){
+        const day = data.hourly.time[0].split('T')[0];
+        selectedDateStr = day;
+        renderHourlyForecast(data, selectedDateStr);
+      }
+
+      if(data.daily && data.daily.temperature_2m_max){
+        const hi = Math.round(data.daily.temperature_2m_max[0]);
+        const lo = Math.round(data.daily.temperature_2m_min[0]);
+        const hl = card.querySelector('.card-highlow') || (()=>{ const el=document.createElement('div'); el.className='mt-4 bg-white px-4 py-2 rounded-full shadow-sm border border-outline-variant/10 card-highlow'; card.querySelector('.flex-none')?.appendChild(el); return el; })();
+        hl.innerHTML = `<p class="font-label-md text-label-md text-on-surface">H: ${hi}° L: ${lo}°</p>`;
+      }
+
+      const forecastContainer = card.querySelector('.forecast-grid') || card.querySelector('.mt-16 .grid');
+      if(forecastContainer && data.daily && data.daily.time){
+        forecastContainer.innerHTML = '';
+        for(let i=0;i<data.daily.time.length;i++){
+          const day = data.daily.time[i];
+          const max = Math.round(data.daily.temperature_2m_max[i]);
+          const min = Math.round(data.daily.temperature_2m_min[i]);
+          const d = new Date(day);
+          const label = i===0 ? 'Heute' : d.toLocaleDateString('de-DE',{weekday:'short'});
+          const item = document.createElement('div');
+          item.className='bg-surface-container-low/50 p-6 rounded-[20px] text-center hover:bg-primary-container/20 transition-all duration-300';
+          item.innerHTML = `<p class="font-label-md text-label-md text-on-surface mb-3">${label}</p><span class="material-symbols-outlined text-secondary text-4xl mb-3" style="font-variation-settings: 'FILL' 1;">wb_sunny</span><div class="flex justify-center gap-3"><span class="font-label-md text-label-md text-on-surface">${max}°</span><span class="font-label-md text-label-md text-on-surface-variant">${min}°</span></div>`;
+          forecastContainer.appendChild(item);
+        }
+      }
+
+    }catch(err){ console.error(err); alert('Fehler beim Laden der Wetterdaten'); }
+  }
+
+  input.addEventListener('input', () => {
+    selectedPlace = null;
+    clearTimeout(searchTimeout);
+    const query = input.value.trim();
+    if(query.length < 2){ closeSuggestions(); return; }
+    searchTimeout = setTimeout(async () => {
+      const places = await fetchPlaces(query, 5);
+      if(places.length > 0){
+        renderSuggestions(places);
+      } else {
+        closeSuggestions();
+      }
+    }, 250);
+  });
+
+  // Allow confirming the search with Enter: if suggestions are open, pick the
+  // first suggestion; otherwise perform the search for the typed query.
+  input.addEventListener('keydown', async (e) => {
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      const visible = !suggestionsBox.classList.contains('hidden');
+      const items = suggestionList.querySelectorAll('li');
+      if(visible && items.length > 0){
+        // choose the first suggestion
+        items[0].click();
+      } else {
+        const q = input.value.trim();
+        if(!q){ alert('Bitte Ort eingeben'); return; }
+        await fetchWeatherFor(q);
+      }
+    }
+  });
+
+  document.addEventListener('click', event => {
+    if(!searchContainer.contains(event.target)){
+      closeSuggestions();
+    }
+  });
+
+  btn.addEventListener('click', async ()=>{
+    const q = input.value.trim();
+    if(!q){ alert('Bitte Ort eingeben'); return; }
+    await fetchWeatherFor(q);
+  });
+
+  // Removed default prefill and automatic fetch to keep the input empty
+  // User will trigger search via button or Enter
+});
+</script>
 </body></html>
